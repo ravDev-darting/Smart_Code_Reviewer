@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SmartCodeReviewer" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <!-- Status bar color for API 21+ -->
+        <item name="android:statusBarColor">#1B123F</item>
+        <!-- For API 23+ (Android 6.0+), this controls icon color -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>
